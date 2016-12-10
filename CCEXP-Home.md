@@ -6,7 +6,7 @@ Please follow the links on the following for detailed information on how to use 
 The client (user of CCEXP Library) can have as many CCEXP objects he needs. Each CCEXP object is consist of Tables of data, of different types (_i.e. int, float etc_). Each CCEXP object is also referring to a FILE, where it can write it's Tables' data when the client request it.
 
 ## Initialize
-Initialization can be done with two ways; via the Constructor of CCEXP, or the Initialize() function.
+Initialization can be done with two ways; via the Constructor of CCEXP, or the Initialize() function.  
 I.e. we want to initialize a CCEXP object named "DBG". Below are shown the two methods of initialization:
 * Via the Constructor. 
 ```cpp
@@ -42,14 +42,14 @@ CCEXP::AddTable<float>(DBG, "Position", "single");
 ## Adding Data
 Adding data to Tables of CCEXP objects is done via different methods. Each method is consist of two overloaded methods. The first method is using the name of the Table, i.e. "Timestamp". The second method is using the Index of the Table, according to the order that the addition of the table was done in the CCEXP object. I.e. 0 for Timestamp table, and 1 for Position Table. Using indexes is a bit faster than using name, as string comparisons are avoided. Using table names however, makes the code more readable.
 
-List of Methods:
-AddVal Add 1 element at the current Column/Row position at a Table.
-SetVal Add 1 element at the selected Column/Row position at a Table, if it already this position exist.
-AddRow Add 1 row of arbitrary number of elements at a new Row for a Table.
-AppendRow Append 1 row of arbitrary number of elements after the last column of a given row.
-InitRowByScalar Initialize a row of a Table, with N elements with a specific number.
-NewRow Denotes that the next data that will be added with AddVal will be placed in a new row.
-NoNewRow Cancels the NewRow effect. The next data that will be added will be added normally in previous row.
+List of Methods:  
+AddVal Add 1 element at the current Column/Row position at a Table.  
+SetVal Add 1 element at the selected Column/Row position at a Table, if it already this position exist.  
+AddRow Add 1 row of arbitrary number of elements at a new Row for a Table.  
+AppendRow Append 1 row of arbitrary number of elements after the last column of a given row.  
+InitRowByScalar Initialize a row of a Table, with N elements with a specific number.  
+NewRow Denotes that the next data that will be added with AddVal will be placed in a new row.  
+NoNewRow Cancels the NewRow effect. The next data that will be added will be added normally in previous row.  
 
 
 ### AddVal
