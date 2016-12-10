@@ -38,6 +38,39 @@ CCEXP::AddTable<float>(DBG, "Position", "single");
 	CCEXP::AddTable<float>(DBG, "Position", "single");
 ```
 
+## Store Data and Shutdown
+Use the _StoreData()_ method to store memory data to the FILE that used during initialization.  
+If the _StoreData()_ method is not called then no file will be created and all Table data will be lost at the end of the session.
+Use _Reset()_ to reset the CCEXP object, clean it's Tables and all it's data. The Re-Initialize it to use it again as a new one!
+
+```cpp
+	// When we want to save all Table's data to the selected FILE.
+	CCEXP::StoreData(DBG);
+	// A good strategy is usually to reset the CCEXP object after StoraData().
+	CCEXP::Reset(DBG);
+```
+
+### Storing a large number of data into multiple files
+In case where data are too many to hold in a file, a series of files can be used, using the method _StoreIData()_.
+```cpp
+	CCEXP::CCEXP DBG("DBG_File.ccexp");
+	CCEXP::AddTable<uint32_t>(DBG, "Timestamp", "uint32");
+	
+	// ..... Add Data to Tables of a CCEXP Object .....
+	
+	CCEXP::StoreIData(DBG);
+	// This will create the file DBG_File.ccexp.0000 with all data.
+	// Then all Tables' data will be cleared.
+	
+	// ..... Add MORE Data to Tables of a CCEXP Object .....
+	CCEXP::StoreIData(DBG);
+	// This will create the file DBG_File.ccexp.0001 with all later data.
+	// Then all Tables' data will be cleared.
+
+	CCEXP::Reset(DBG); // Clear also the Tables from the CCEXP object.
+```
+
+
 # CCEXP - Add and Delete data methods
 ## Adding Data
 Adding data to Tables of CCEXP objects is done via different methods. Each method is consist of two overloaded methods. The first method is using the name of the Table, i.e. "Timestamp". The second method is using the Index of the Table, according to the order that the addition of the table was done in the CCEXP object. I.e. 0 for Timestamp table, and 1 for Position Table. Using indexes is a bit faster than using name, as string comparisons are avoided. Using table names however, makes the code more readable.
@@ -56,7 +89,7 @@ Adding data to Tables of CCEXP objects is done via different methods. Each metho
 |[NoNewRow](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#nonewrow) | Cancels the NewRow effect if it is used without '1' as third argument.  |
 
 
-# CCEXP - Read data methods
+# CCEXP - Read information and data methods
 // TODO
 
 # CCEXP - Error tracking.
