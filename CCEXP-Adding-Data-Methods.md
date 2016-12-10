@@ -1,14 +1,14 @@
 # List of Methods:
 | Methods | Description |
 | ------- | ----------- |
-|[AddVal](https://github.com/terablade2001/CCEXP/wiki/_new#addval) | Add 1 element at the current Column/Row position at a Table.  |
-|[SetVal](https://github.com/terablade2001/CCEXP/wiki/_new#setval) | Add 1 element at the selected Column/Row position at a Table, if it already this position exist.  |
-|[AddRow](https://github.com/terablade2001/CCEXP/wiki/_new#addrow) | Add 1 row of arbitrary number of elements at a new Row for a Table.  |
-|[ReplaceRow](https://github.com/terablade2001/CCEXP/wiki/_new#replacerow) | Replaces 1 row of arbitrary number of elements with a new Row for a Table.  |
-|[AppendRow](https://github.com/terablade2001/CCEXP/wiki/_new#appendrow) | Append 1 row of arbitrary number of elements after the last column of a given row. | 
-|[InitRowByScalar](https://github.com/terablade2001/CCEXP/wiki/_new#initrowbyscalar) | Initialize a row of a Table, with N elements with a specific number.  |
-|[NewRow](https://github.com/terablade2001/CCEXP/wiki/_new#newrow) | Denotes that the next data that will be added with AddVal will be placed in a new row.  |
-|[NoNewRow](https://github.com/terablade2001/CCEXP/wiki/_new#nonewrow) | Cancels the NewRow effect if it is used without '1' as third argument.  |
+|[AddVal](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#addval) | Add 1 element at the current Column/Row position at a Table.  |
+|[SetVal](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#setval) | Add 1 element at the selected Column/Row position at a Table, if it already this position exist.  |
+|[AddRow](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#addrow) | Add 1 row of arbitrary number of elements at a new Row for a Table.  |
+|[ReplaceRow](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#replacerow) | Replaces 1 row of arbitrary number of elements with a new Row for a Table.  |
+|[AppendRow](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#appendrow) | Append 1 row of arbitrary number of elements after the last column of a given row. | 
+|[InitRowByScalar](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#initrowbyscalar) | Initialize a row of a Table, with N elements with a specific number.  |
+|[NewRow](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#newrow) | Denotes that the next data that will be added with AddVal will be placed in a new row.  |
+|[NoNewRow](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#nonewrow) | Cancels the NewRow effect if it is used without '1' as third argument.  |
 
 
 # AddVal
@@ -28,7 +28,7 @@ The result will be like:
 | Timestamp     | 1 | 100 |
 | Position      | 1 | 100 |
 
-[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/_new#list-of-methods)  
+[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#list-of-methods)  
 
 # SetVal
 Example:
@@ -45,7 +45,7 @@ Example:
 ```
 In the result the 10th column (_9 is 0-based index in C++_) of the first row, for the Table _Timestamp_, will be 101, while for the same column and row for the Table _Position_ will be 33.3 .
 
-[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/_new#list-of-methods)  
+[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#list-of-methods)  
 
 # AddRow
 Example:
@@ -66,7 +66,7 @@ The result will be like:
 | Timestamp     | 1 | 100 |
 | Position      | 100 | 3 |
 
-[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/_new#list-of-methods)  
+[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#list-of-methods)  
 
 # AppendRow
 Example:
@@ -87,7 +87,7 @@ The result will be like:
 | Timestamp     | 1 | 100 |
 | Position      | 1 | 300 |
 
-[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/_new#list-of-methods)  
+[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#list-of-methods)  
 
 # ReplaceRow
 Example:
@@ -116,7 +116,7 @@ The result will be like:
 | Timestamp     | 1 | 1 |
 | Position      | 1 | 3 |
 
-[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/_new#list-of-methods)  
+[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#list-of-methods)  
 
 # InitRowByScalar
 Example:
@@ -142,7 +142,7 @@ where:
 Position-Row{0} = [1.0f 1.0f 1.0f];  
 Position-Row{100} = [2.0f 2.0f 2.0f];  
 
-[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/_new#list-of-methods)  
+[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#list-of-methods)  
 
 # NewRow
 _Note_: Using '1' as third argument, creates a new empty Row at the table, while
@@ -178,7 +178,7 @@ Timestamp-Row{4}: 0 Cols
 Timestamp-Row{5}: 2 Cols  
 Timestamp-Row{6}: 2 Cols  
 
-[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/_new#list-of-methods)  
+[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#list-of-methods)  
 
 # NoNewRow
 Example:
@@ -199,6 +199,6 @@ The result will be like:
 Timestamp-Row{0}: 3 Cols  
 Timestamp-Row{1}: 3 Cols  
 
-[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/_new#list-of-methods)  
+[^ List of Methods ^](https://github.com/terablade2001/CCEXP/wiki/CCEXP-Adding-Data-Methods#list-of-methods)  
 
 
